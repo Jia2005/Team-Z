@@ -1,0 +1,195 @@
+{
+  "version": "SHOP-PKG-2026.12-v1",
+  "note": "Illustrative rate table built for this demo. Not a filed insurance product. Rates are basis points (1 bp = 0.01%) of sum insured; every amount is integer paise.",
+  "sections": [
+    {
+      "key": "stock_fire",
+      "label": "Stock in trade — fire & allied perils",
+      "group": "stock",
+      "rateBp": 7,
+      "required": true
+    },
+    {
+      "key": "stock_burglary",
+      "label": "Stock in trade — burglary & housebreaking",
+      "group": "stock",
+      "rateBp": 15,
+      "required": false,
+      "defaultOn": true
+    },
+    {
+      "key": "fixture_fire",
+      "label": "Furniture, fixtures & fittings — fire",
+      "group": "fixture",
+      "rateBp": 4,
+      "required": true
+    },
+    {
+      "key": "equipment_fire",
+      "label": "Plant, machinery & equipment — fire",
+      "group": "equipment",
+      "rateBp": 6,
+      "required": true
+    },
+    {
+      "key": "equipment_breakdown",
+      "label": "Equipment breakdown — fridge/freezer motors",
+      "group": "equipment",
+      "rateBp": 18,
+      "required": false,
+      "defaultOn": false
+    },
+    {
+      "key": "glass",
+      "label": "Plate glass — shopfront",
+      "group": "glass",
+      "rateBp": 10,
+      "required": true
+    },
+    {
+      "key": "public_liability",
+      "label": "Public liability — third party",
+      "group": null,
+      "flatPerLakhPaise": 6000,
+      "defaultLimitLakh": 5,
+      "minLimitLakh": 1,
+      "maxLimitLakh": 100,
+      "required": true
+    },
+    {
+      "key": "employee_cover",
+      "label": "Employee cover — per head",
+      "group": null,
+      "perHeadPaise": 9000,
+      "required": true
+    }
+  ],
+  "loadings": [
+    {
+      "key": "no_fire_extinguisher",
+      "label": "No fire extinguisher on premises",
+      "appliesTo": [
+        "stock_fire",
+        "fixture_fire",
+        "equipment_fire"
+      ],
+      "factorBp": 11000
+    },
+    {
+      "key": "building_age_over_20",
+      "label": "Building older than 20 years",
+      "appliesTo": [
+        "stock_fire",
+        "fixture_fire",
+        "equipment_fire"
+      ],
+      "factorBp": 10500
+    },
+    {
+      "key": "no_shutter",
+      "label": "No shutter or locking arrangement",
+      "appliesTo": [
+        "stock_burglary"
+      ],
+      "factorBp": 11500
+    },
+    {
+      "key": "cctv_installed",
+      "label": "CCTV installed",
+      "appliesTo": [
+        "stock_burglary"
+      ],
+      "factorBp": 9500
+    }
+  ],
+  "excessOptions": [
+    {
+      "paise": 250000,
+      "label": "₹2,500",
+      "factorBp": 10000
+    },
+    {
+      "paise": 500000,
+      "label": "₹5,000",
+      "factorBp": 9700
+    },
+    {
+      "paise": 1000000,
+      "label": "₹10,000",
+      "factorBp": 9300
+    }
+  ],
+  "gstBp": 1800,
+  "depreciation": {
+    "stock": [
+      {
+        "maxAgeMonths": null,
+        "bp": 0
+      }
+    ],
+    "fixture": [
+      {
+        "maxAgeMonths": 12,
+        "bp": 0
+      },
+      {
+        "maxAgeMonths": 36,
+        "bp": 1500
+      },
+      {
+        "maxAgeMonths": 60,
+        "bp": 2500
+      },
+      {
+        "maxAgeMonths": null,
+        "bp": 4000
+      }
+    ],
+    "equipment": [
+      {
+        "maxAgeMonths": 12,
+        "bp": 0
+      },
+      {
+        "maxAgeMonths": 36,
+        "bp": 2000
+      },
+      {
+        "maxAgeMonths": 60,
+        "bp": 3500
+      },
+      {
+        "maxAgeMonths": null,
+        "bp": 5000
+      }
+    ],
+    "glass": [
+      {
+        "maxAgeMonths": null,
+        "bp": 0
+      }
+    ],
+    "other": [
+      {
+        "maxAgeMonths": null,
+        "bp": 0
+      }
+    ]
+  },
+  "claimRules": {
+    "excessPctBp": 500,
+    "surveyorReferralConfidenceBp": 6000,
+    "averageClause": true,
+    "machineryExclusion": {
+      "perils": [
+        "electrical_short_circuit"
+      ],
+      "categories": [
+        "equipment"
+      ],
+      "reason": "The standard shop package excludes damage to electrical and electronic equipment from its own short circuit, arcing or self-heating. A surveyor decides whether this loss falls under the exclusion or under a covered peril."
+    }
+  },
+  "minimumPremiumPaise": 100000,
+  "minimumPremiumNote": "A small shop is quoted at the insurer's minimum premium, not at a straight percentage of sum insured. This register's rate-based premium is Rs 1,045.17 against a Rs 1,000 floor, so the sample sits just above it; the floor stops binding at about 92% of this register's sum insured, which is why 90% and 80% cover cost the same."
+}
