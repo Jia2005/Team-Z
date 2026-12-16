@@ -1,0 +1,27 @@
+{
+  "event": {
+    "type": "Fire — electrical short circuit",
+    "peril": "electrical_short_circuit",
+    "date": "2026-12-12",
+    "time": "02:40",
+    "description": "Short circuit in the rear stock room. Shelving and stock on the back two racks burned; smoke and water damage through the rest."
+  },
+  "photos": [
+    { "name": "claim-burnt-racks.jpg", "caption": "Rear racks after the fire" },
+    { "name": "claim-burnt-stock.jpg", "caption": "Burnt grain and oil stock" },
+    { "name": "claim-freezer.jpg", "caption": "Freezer wiring burnt out" },
+    { "name": "claim-smoke-damage.jpg", "caption": "Smoke and water damage, front shelves" }
+  ],
+  "lines": [
+    { "label": "Rice (Indrayani)", "category": "stock", "quantity": 90, "unit": "kg", "confidence": 0.93, "photo": "claim-burnt-stock.jpg", "salvagePct": 0 },
+    { "label": "Wheat atta", "category": "stock", "quantity": 60, "unit": "kg", "confidence": 0.91, "photo": "claim-burnt-stock.jpg", "salvagePct": 0 },
+    { "label": "Sunflower oil", "category": "stock", "quantity": 150, "unit": "L", "confidence": 0.88, "photo": "claim-burnt-stock.jpg", "salvagePct": 0 },
+    { "label": "Sugar", "category": "stock", "quantity": 60, "unit": "kg", "confidence": 0.9, "photo": "claim-smoke-damage.jpg", "salvagePct": 30 },
+    { "label": "Biscuits & snacks cartons", "category": "stock", "quantity": 15, "unit": "carton", "confidence": 0.85, "photo": "claim-burnt-stock.jpg", "salvagePct": 0 },
+    { "label": "Soap & detergent cartons", "category": "stock", "quantity": 8, "unit": "carton", "confidence": 0.82, "photo": "claim-smoke-damage.jpg", "salvagePct": 0 },
+    { "label": "Steel shelving racks", "category": "fixture", "quantity": 4, "unit": "unit", "confidence": 0.89, "photo": "claim-burnt-racks.jpg", "salvagePct": 10 },
+    { "label": "Deep freezer", "category": "equipment", "quantity": 1, "unit": "unit", "confidence": 0.87, "photo": "claim-freezer.jpg", "salvagePct": 0 },
+    { "label": "Cigarettes & tobacco", "category": "stock", "quantity": 1, "unit": "lot", "confidence": 0.44, "photo": "claim-smoke-damage.jpg", "salvagePct": 0 },
+    { "label": "Gold ornaments kept in counter drawer", "category": "other", "quantity": 1, "unit": "lot", "confidence": 0.51, "photo": "claim-smoke-damage.jpg", "salvagePct": 0, "estimatedValueInr": 140000 }
+  ]
+}
