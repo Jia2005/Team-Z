@@ -1,0 +1,46 @@
+{
+  "shop": {
+    "name": "Shree Ganesh Kirana & General Stores",
+    "owner": "Sunita Pawar",
+    "address": "Shop 4, Paud Road, Kothrud, Pune 411038",
+    "areaSqft": 320,
+    "construction": "pucca",
+    "buildingAgeYears": 18,
+    "hasShutter": true,
+    "hasCCTV": true,
+    "hasFireExtinguisher": false,
+    "employees": 2,
+    "language": "mr"
+  },
+  "items": [
+    { "label": "Rice (Indrayani)", "category": "stock", "quantity": 250, "unit": "kg", "unitValueInr": 45, "confidence": 0.94, "aliases": ["rice", "chawal", "tandul", "indrayani"] },
+    { "label": "Wheat atta", "category": "stock", "quantity": 180, "unit": "kg", "unitValueInr": 38, "confidence": 0.92, "aliases": ["atta", "wheat flour", "flour"] },
+    { "label": "Sunflower oil", "category": "stock", "quantity": 120, "unit": "L", "unitValueInr": 140, "confidence": 0.89, "aliases": ["oil", "tel", "sunflower"] },
+    { "label": "Sugar", "category": "stock", "quantity": 200, "unit": "kg", "unitValueInr": 44, "confidence": 0.91, "aliases": ["sugar", "sakhar", "cheeni"] },
+    { "label": "Toor dal", "category": "stock", "quantity": 90, "unit": "kg", "unitValueInr": 130, "confidence": 0.88, "aliases": ["toor dal", "dal", "tur dal", "pulses"] },
+    { "label": "Chana dal", "category": "stock", "quantity": 60, "unit": "kg", "unitValueInr": 95, "confidence": 0.86, "aliases": ["chana dal", "dal", "pulses"] },
+    { "label": "Biscuits & snacks cartons", "category": "stock", "quantity": 40, "unit": "carton", "unitValueInr": 850, "confidence": 0.83, "aliases": ["biscuits", "snacks", "wafers", "chips"] },
+    { "label": "Soap & detergent cartons", "category": "stock", "quantity": 30, "unit": "carton", "unitValueInr": 1200, "confidence": 0.81, "aliases": ["soap", "detergent", "surf", "sabun"] },
+    { "label": "Cold drink crates", "category": "stock", "quantity": 25, "unit": "crate", "unitValueInr": 520, "confidence": 0.84, "aliases": ["cold drinks", "soft drinks", "thanda", "crates"] },
+    { "label": "Dairy & frozen stock", "category": "stock", "quantity": 1, "unit": "lot", "unitValueInr": 18000, "confidence": 0.62, "aliases": ["dairy", "milk", "frozen", "ice cream"] },
+    { "label": "Cigarettes & tobacco", "category": "stock", "quantity": 1, "unit": "lot", "unitValueInr": 22000, "confidence": 0.58, "aliases": ["cigarettes", "tobacco", "gutkha"] },
+    { "label": "Stationery & misc", "category": "stock", "quantity": 1, "unit": "lot", "unitValueInr": 9000, "confidence": 0.6, "aliases": ["stationery", "misc", "notebooks"] },
+    { "label": "Steel shelving racks", "category": "fixture", "quantity": 14, "unit": "unit", "unitValueInr": 3500, "confidence": 0.87, "ageMonths": 40, "aliases": ["racks", "shelves", "shelving", "steel racks"] },
+    { "label": "Wooden counter", "category": "fixture", "quantity": 1, "unit": "unit", "unitValueInr": 12000, "confidence": 0.9, "ageMonths": 40, "aliases": ["counter", "desk"] },
+    { "label": "Plastic crates & bins", "category": "fixture", "quantity": 20, "unit": "unit", "unitValueInr": 450, "confidence": 0.79, "ageMonths": 24, "aliases": ["crates", "bins", "plastic"] },
+    { "label": "Visi cooler (display fridge)", "category": "equipment", "quantity": 1, "unit": "unit", "unitValueInr": 28000, "confidence": 0.88, "ageMonths": 30, "aliases": ["visi cooler", "display fridge", "fridge", "cooler"] },
+    { "label": "Deep freezer", "category": "equipment", "quantity": 1, "unit": "unit", "unitValueInr": 22000, "confidence": 0.9, "ageMonths": 30, "aliases": ["deep freezer", "freezer", "fridge"] },
+    { "label": "Air conditioner", "category": "equipment", "quantity": 1, "unit": "unit", "unitValueInr": 32000, "confidence": 0.86, "ageMonths": 18, "aliases": ["ac", "air conditioner", "split ac"] },
+    { "label": "CCTV kit (4 cameras + DVR)", "category": "equipment", "quantity": 1, "unit": "unit", "unitValueInr": 11200, "confidence": 0.85, "ageMonths": 14, "aliases": ["cctv", "camera", "dvr"] },
+    { "label": "Inverter & battery", "category": "equipment", "quantity": 1, "unit": "unit", "unitValueInr": 18000, "confidence": 0.82, "ageMonths": 22, "aliases": ["inverter", "battery", "ups"] },
+    { "label": "Billing computer & printer", "category": "equipment", "quantity": 1, "unit": "unit", "unitValueInr": 24000, "confidence": 0.87, "ageMonths": 20, "aliases": ["computer", "printer", "billing", "pos"] },
+    { "label": "Weighing scales", "category": "equipment", "quantity": 2, "unit": "unit", "unitValueInr": 2500, "confidence": 0.9, "ageMonths": 26, "aliases": ["weighing scale", "scale", "kanta"] },
+    { "label": "Shopfront glass panel", "category": "glass", "quantity": 1, "unit": "unit", "unitValueInr": 18000, "confidence": 0.84, "ageMonths": 40, "aliases": ["glass", "shopfront", "window glass"] }
+  ],
+  "photos": [
+    { "name": "shelf-run-1.jpg", "caption": "Shelf run, front" },
+    { "name": "shelf-run-2.jpg", "caption": "Shelf run, rear" },
+    { "name": "counter-and-fridge.jpg", "caption": "Counter, visi cooler, freezer" },
+    { "name": "stock-room.jpg", "caption": "Stock room" }
+  ]
+}
