@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Dukaan Shield — pre-loss register, shop cover, claim pack</title>
+<link rel="icon" href="/img/mark.svg" />
+<link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <img src="/img/mark.svg" alt="" class="mark" />
+    <div>
+      <div class="brand-name">Dukaan Shield</div>
+      <div class="brand-sub">pre-loss register · shop package · claim pack</div>
+    </div>
+  </div>
+  <div class="topbar-right">
+    <span class="chip" id="chip-rate" title="Rating table version"></span>
+    <span class="chip" id="chip-vision" title="Vision provider in use"></span>
+    <span class="chip chip-audit" id="chip-audit" title="Hash-chained audit entries"></span>
+    <div class="lang-toggle" role="group" aria-label="Language">
+      <button data-lang="en" class="on">EN</button>
+      <button data-lang="hi">हिं</button>
+      <button data-lang="mr">मरा</button>
+    </div>
+    <button class="btn ghost small" id="withdraw" hidden>Withdraw &amp; delete</button>
+    <button class="btn ghost small" id="reset">Reset demo</button>
+  </div>
+</header>
+
+<nav class="stepper" id="stepper" aria-label="Journey"></nav>
+
+<main id="app" class="app">
+  <div class="boot">Loading…</div>
+</main>
+
+<footer class="foot">
+  <span>The model never sets a price, a rate or a payout formula. Code applies the register's own values and a versioned rate table.</span>
+  <span id="foot-note"></span>
+</footer>
+
+<script type="module" src="/js/app.js"></script>
+</body>
+</html>
