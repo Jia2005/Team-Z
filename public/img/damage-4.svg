@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+<rect width="400" height="300" fill="#2c2a28"/>
+<rect x="20" y="170" width="360" height="90" fill="#4a443c"/>
+<rect x="20" y="160" width="360" height="16" fill="#6b5a3a" opacity="0.8"/>
+<rect x="70" y="120" width="60" height="40" rx="3" fill="#6b5a3a" opacity="0.65"/>
+<rect x="150" y="128" width="40" height="32" rx="3" fill="#6b5a3a" opacity="0.5"/>
+<rect x="240" y="100" width="110" height="60" rx="4" fill="#6b5a3a" opacity="0.55"/>
+<path d="M20 260 q80 -50 180 -20 q90 28 180 -10 L380 260 Z" fill="#0d0b0a" opacity="0.5"/>
+<text x="20" y="34" font-family="system-ui,sans-serif" font-size="16" fill="#6b5a3a" opacity="0.9">Smoke and water</text>
+</svg>

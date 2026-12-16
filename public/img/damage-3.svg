@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+<rect width="400" height="300" fill="#252a2b"/>
+<rect x="30" y="150" width="340" height="110" rx="6" fill="#3c4a4c"/>
+<rect x="60" y="60" width="120" height="170" rx="6" fill="#7a3b23" opacity="0.9"/>
+<rect x="68" y="70" width="104" height="120" rx="4" fill="#dfe9ea" opacity="0.75"/>
+<rect x="215" y="95" width="130" height="135" rx="6" fill="#7a3b23" opacity="0.85"/>
+<rect x="225" y="105" width="110" height="90" rx="4" fill="#dfe9ea" opacity="0.7"/>
+<path d="M215 230 q30 -60 70 -40 q40 20 60 60 Z" fill="#0b0908" opacity="0.7"/>
+<circle cx="285" cy="150" r="40" fill="#a1401f" opacity="0.35"/>
+<text x="20" y="34" font-family="system-ui,sans-serif" font-size="16" fill="#7a3b23" opacity="0.9">Burnt-out freezer</text>
+</svg>
